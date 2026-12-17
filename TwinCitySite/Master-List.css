@@ -1,0 +1,225 @@
+/*!!!if the page is shorter than the monitor screen the background will not reach the bottom of the page*/
+body {
+    background-color: #3C6E39;
+    background-image: url(Images/Backgrounds/RainyFreeway.gif);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    margin: 0;
+    /*teehehehe
+    filter: blur(5px);
+    -webkit-filter: blur(5px);
+    */
+}
+/*??? the three elements bellow should only apply to items in the .blurb class ???*/
+a {
+    color: #CAD692;
+}
+
+ul {
+    margin-top: -10px;
+    margin-bottom: -10px;
+}
+
+/*Header*/
+.header {
+    overflow: hidden;
+    padding: 0px 0px 1% 0px;
+    vertical-align: middle;
+}
+.header a {
+    float: left;
+    text-align: center;
+    text-decoration: none;
+    margin: 0px 10px 0px 10px
+}
+.header a.logo {
+    font-size: 30px;
+}
+.header a:hover {
+    background-color: rgba(92,163,88,0.5);
+    border-radius: 10px;
+}
+.header a.current {
+    background-color: rgba(92,163,88,0.5);
+}
+.headerbtns {
+    float: right;
+}
+
+.sidenav {
+    border-style: solid;
+    border-width: medium;
+    border-radius: 10px;
+    background-color: rgba(92,163,88,0.5);
+    border-color: #423A2C;
+    width: 22%;
+    margin: 10px;
+    padding: 3px 3px 3px 3px;
+    position: fixed;
+}
+.sidenav a {
+    padding: 2px 7px;
+    display: block;
+}
+.sidenav a:hover {
+    background-color: rgba(138,227,134,0.5);
+    border-radius: 7px;
+}
+
+/*
+header for my pages
+*/
+.header .mine {
+    line-height: 0.5in;
+    background-color: rgba(60,110,57,0.9);
+    height: 0.5in;
+    width: 100%;
+    border-bottom: medium solid #423A2C;
+}
+.header .mine a {
+    font-size: 30px;
+}
+.header .mine a.current {
+    /*??? this is a little dark ???*/
+    color: #423A2C;
+}
+
+/*
+slim header for custom sites
+*/
+.header .others {
+
+}
+
+/*Footer*/
+.footer {
+    padding:10px 0;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    background-color: rgba(60,110,57,0.8);
+    border-top: medium solid #423A2C;
+    margin-top: 10px;
+    font-size: small;
+}
+.footer h3 {
+    margin-top: 0px;
+}
+.footer p {
+    margin: -10px 0px -10px 0px;
+}
+
+/*Custom*/
+.two-column {
+    column-count: 2;
+    column-gap: 4%;
+}
+.three-column {
+    column-count: 3;
+    column-gap: 5px;
+}
+
+/*
+encompassing div to give sections separate transparent green backgrounds
+*/
+.blurb {
+    border-style: solid;
+    border-width: medium;
+    border-radius: 10px;
+    background-color: rgba(92,163,88,0.5);
+    border-color: #423A2C;
+    padding: 15px;
+    padding-bottom: 25px;
+    margin: 0px 5px;
+    break-inside: avoid;
+    page-break-inside: avoid;
+    margin-bottom: 10px;
+}
+.blurb a{
+    text-decoration: none;
+}
+.blurb li {
+    margin-left: -30px;
+}
+.blurb h4 {
+    margin-bottom: 13px;
+}
+.blurb h6 {
+    margin-top: 20px;
+    margin-bottom: 15px;
+}
+
+.centerblurb {
+    border-style: solid;
+    border-width: medium;
+    border-radius: 10px;
+    background-color: rgba(92,163,88,0.5);
+    border-color: #423A2C;
+    padding: 15px;
+    display: flex;
+    margin: 10px 25%;
+    justify-content: center;
+    align-items: center;
+}
+.centerblurd .twocolumn .chunk{
+    text-align: left;
+}
+
+/*
+div class which always keeps a section of elements together,
+primarily used to keep lists together in a the column formats without inteior .blurb elements
+*/
+.chunk {
+    break-inside: avoid;
+    page-break-inside: avoid;
+}
+.chunk a {
+    text-decoration: none;
+}
+.chunk h4 {
+    margin-bottom: 10px;
+}
+.chunk h5 {
+    margin-bottom: 10px;
+}
+.chunk li {
+    list-style-type: default;
+    margin-left: -30px;
+}
+
+@media screen and (max-width: 950px) {
+    body {
+        font-size: large;
+    }
+    
+    header.mine{
+        /*this isn't making the header bar larger for ipads*/
+        line-height: 1in;
+        height: 1in;
+    }
+
+    .centerblurb {
+        /*might be worth it to change this to a percentage so that the transition is less jaring*/
+        margin: 10px;
+    }
+
+    .sidenav {
+        width: auto;
+        position: relative;
+    }
+    .sidenav a{
+        text-decoration: none;
+        text-align: center;
+        font-size: x-large;
+    }
+}
+
+@media screen and (max-width: 500px) {
+    body{
+        font-size: medium;
+    }
+    .header .mine a{
+        font-size: medium;
+    }
+}
